@@ -1,1 +1,1 @@
-Last harness commit: 2026-11-27T18:42:02Z
+Last harness commit: 2026-12-05T11:31:37Z
